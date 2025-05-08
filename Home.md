@@ -16,8 +16,9 @@ se aplican los patrones de diseño *Prototype* (Para clonar credenciales) y *Sin
 
 ## 🚀 Cómo ejecutar
 
-1. Clonar el repositorio:
+## Clonar el repositorio:
    ```bash
-   git clone https://github.com/usuario/repositorio.git
+   git clone https://github.com/GABooGGG2004/GeneradorEventos.git
    cd repositorio
+
 
