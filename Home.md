@@ -5,8 +5,7 @@
 Gabriel Escárate - Patrones de diseño
 
 ## Objetivo del proyecto
-Este sistema permite emitir credenciales personalizadas para un evento, a partir de una plantilla clonable. 
-se aplican los patrones de diseño *Prototype* (Para clonar credenciales) y *Singleton* (Para la configuración global).
+Este sistema facilita la creación de credenciales personalizadas para generar eventos, utilizando una plantilla que se puede replicar. Emplea los patrones de diseño *Prototype* para la clonación de las credenciales y *Singleton* para gestionar la configuración global del evento.
 
 ## Tecnología Usada
 
@@ -24,9 +23,15 @@ se aplican los patrones de diseño *Prototype* (Para clonar credenciales) y *Sin
 ```
 ## Patrón Prototype - aplicación
 
+la clase Credencial define los atributos y métodos relacionados con una credencial, permite clonar objetos de esta clase y también puede ser serializada para su almacenamiento o transmisión.
+
 ![image](https://github.com/user-attachments/assets/e7b0df07-33e6-48f4-b12e-75b57ed84d03)
 
 ## Patrón Singleton - Aplicación
+
+La clase GeneradorCredenciales implementa el patrón Singleton, lo que asegura que haya una única instancia de la clase.
+
+Proporciona un método para crear nuevas credenciales basadas en una plantilla.
 
 ![image](https://github.com/user-attachments/assets/c0b4bb75-7afe-4308-8db5-ffdaec2700ff)
 
@@ -36,7 +41,7 @@ se aplican los patrones de diseño *Prototype* (Para clonar credenciales) y *Sin
 
 ## Diagrama UML
 
-![image](https://github.com/user-attachments/assets/7e7bf6d1-f86c-4050-b6f0-1b3262000763)
+![Patrones](https://github.com/user-attachments/assets/74d6cfd2-8d8d-4562-8dd5-383e8539ea11)
 
 ## Captura del sistema Funcionando
 
